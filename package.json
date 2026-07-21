@@ -8,6 +8,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@playwright/cli": "^0.1.17",
     "@playwright/test": "^1.56.1",
     "@types/node": "^22.9.0",
     "@zerostep/playwright": "^0.1.5"
